@@ -1,8 +1,8 @@
-# 🐍 Retro Snake — Pixel Art Edition (Final Edition)
+# 🐍 Retro Snake — Pixel Art Edition (v3.5 Final Release)
 
 A high-performance, single-file, zero-dependency HTML5 arcade engine. **Free to play, free to study, and free to build on under the MIT License.**
 
-*Coded through a harmonious partnership of human design and AI direction—forged with care, iterated step-by-step, and optimized to run flawlessly across desktop, high-Hz monitors, and mobile screens.*
+*Powered by **the Digital Spellcaster** and **Gemini**—forged through a harmonious partnership of human design and AI engineering, iterated step-by-step, and optimized to run flawlessly across desktop, high-Hz monitors, and modern mobile screens.*
 
 ---
 
@@ -10,180 +10,162 @@ A high-performance, single-file, zero-dependency HTML5 arcade engine. **Free to 
 
 This codebase has lived three distinct lives:
 1. **The Learning Project:** Born as a small, self-contained experiment to explore vanilla browser technologies.
-2. **The Gift:** Rebuilt and personalized as a special birthday gift for my mother (who generously provided the AI subscription that made this level of deep-trench coding possible). 
-3. **The Final Edition:** Polished, generalized, and structurally optimized so that the public-facing version stands as a highly performant, education-ready arcade template for other developers.
+2. **The Gift:** Rebuilt and personalized as a special birthday gift for my mother (who generously provided the AI subscription that made this level of deep-trench coding possible).
+3. **The v3.5 Final Release:** Supercharged with 7 distinct game modes, 12 Pac-Man style evolving mazes, a continuous "Living Mercury" liquid-metal shader, a 5-track procedural chiptune jukebox, audio-synced haptics, and a live Color-Theory Accordion GUI so that the public release stands as both an addictive arcade game and an education-ready blueprint for other developers.
 
 It is designed to close a creative loop: *created, given, and then given again.* If it helps you fall in love with building software alongside artificial intelligence, it has accomplished its purpose.
 
 ---
 
 # 🕹️ PART I: THE PLAYERS & HACKERS MANUAL
-*A user-friendly guide to the features, mechanics, and quick-win visual customizations.*
+*A user-friendly guide to the features, mechanics, and quick-win customizations.*
 
-### 🎮 Gameplay Features
+### 🎮 Gameplay & Visual Features
 
-*   **15 Hand-Tuned Visual Themes:** Every palette is custom-engineered to ensure high visual contrast between the snake and the board. Includes a *Keep Current Theme* setting to lock in your favorite style.
-*   **Gameplay Unlock Progression:** Collect normal food to build your lifetime score and unlock legendary phone body skins, snake patterns, and aesthetic themes.
-*   **Advanced Power-Ups:** 
-    *   *Ghost Mode:* Slip right through your own tail and obstacles.
-    *   *Star Power:* Grant full invincibility and transform obstacles into point multipliers.
-    *   *Food Magnet:* Automatically pull nearby items towards your head.
-    *   *Length Cutter:* Shrink your tail by up to 5 segments to buy yourself breathing room.
-*   **Neon Multiplier & Combos:** Grab consecutive items quickly to build high-score combos with custom on-screen neon progression timers.
-*   **Double-Multiplier Obstacles Mode:** Engage Classic (+50% score) or Extreme (+100% score) obstacle layers for high-risk, high-reward tactical play.
-*   **Walls: OFF (Wrap-Around):** Toggle a wrap-around coordinate setting to play a gentler, mathematically wrapped layout.
+*   **Signature Out-of-the-Box Hardware Setup:**
+    *   Boots immediately into a custom hardware configuration: **`Castles`** (Dark Charcoal Screen Theme) + **`iPod Classic`** (7th-Gen Space-Grey Anodized Shell) + **`Plasma Aurora`** (Bioluminescent Multi-Stop Gradient Snake) + **`Tantalum LED`** (Machined Gunmetal D-Pad with Lightning-Blue LED Triangles) + **`ULTIMATE+`** Neon Bloom.
+*   **7 Distinct Game Modes:**
+    *   **Classic (Walls On):** Traditional solid outer walls and an open arena.
+    *   **No Walls (Wrap):** Seamlessly warp across opposite screen edges for pure high-speed combo flow.
+    *   **Maze (+150% Pts) & Warp Maze (+150% Pts):** Navigate 12 handcrafted, symmetrical Steel Maze blueprints (*Pac-Arcade Classic*, *Ghost House*, *Twin Pillars*, *Diamond Core*, *Pinball Bumpers*, *Hyper Lanes*, and more). Mazes persist and grow by **+1 block per food eaten for 4 levels**, then award a **`+50` Stage Clear Bonus** and morph into the next arcade layout!
+    *   **Maze++ (+250% Pts):** High-density shifting mazes where ramming *any* block with Star Power triggers a full-board **Chain-Reaction Shatter**.
+    *   **Star Rush (+200% Pts):** Warp-Maze arena where a Star Power-Up is *always* on the board, and smashing Steel Maze blocks adds **`+0.6s`** to your active Star Power timer.
+    *   **Power Frenzy (+175% Pts):** High-chaos No-Walls mode with 3x faster power-up spawns and an automatic **`2x Overcharge`** multiplier whenever 2 or more power-ups are active simultaneously.
+*   **Multi-Stop Wave-Gradient Snakes & Reactive "Living Mercury":**
+    *   **Plasma Aurora & 8 Wave-Gradient Skins:** Smooth 6-to-10-stop flowing color waves across the snake's spine (*Plasma Aurora*, *Emerald*, *Ruby Red*, *Sapphire*, *Gold Mamba*, *Monochrome*, *Pac-Snake*, and *Synthwave Sunset*).
+    *   **Liquid Mercury (Rounded-Bar Chrome Tube):** A continuous 4-pass quicksilver capsule renderer whose spine ignites with a **Lightning-Blue Plasma Core** as your combo climbs (`x3 → x10+`) and alchemically shifts into **Molten Gold-Magenta Chrome** during Score Frenzy or **Cryo-Cyan Liquid Metal** during Chrono-Slow.
+*   **Live Color-Theory 5-Category Accordion GUI:**
+    *   Organized cleanly into **Gameplay**, **Appearance**, **Controls**, **Performance**, and **Help** using rounded pill selectors (`▾`) and tactile pill toggle switches (`●───` / `───●`).
+    *   **Real-Time Color-Theory Harmonization:** Cycling *Screen Theme*, *Phone Shell*, *Snake Skin*, or *D-Pad Style* inside **`Appearance ⌄`** immediately re-themes the Settings Menu's dark-glass surface, accent headers, and pill borders using color theory *and* updates the paused game board behind it on every tap.
+*   **16 Screen Themes & 16 Custom Handheld Shells:**
+    *   Includes custom hardware casings like **iPod Classic (Space-Grey Anodized)**, **Pocket 1989 (DMG-01 Putty Grey & Maroon Ink)**, **Atomic Purple (90s Translucent Violet with Visible PCB Circuit Traces)**, **Arcade Cabinet (1980s Mahogany Woodgrain & Gold T-Molding)**, and **iFone 2007 (Two-Tone Brushed Gunmetal & Piano-Black Glass Deck)**.
+*   **6 Tactical Power-Ups & Dedicated Persistent Stars:**
+    *   ⭐ **Star Power:** Never fades from the board and occupies its own dedicated slot (`activeStarItem`) so it never blocks other power-ups from spawning! Grants invincibility, **2x food points**, and smashes Steel Maze walls.
+    *   👻 **Ghost Mode:** Phase harmlessly through your own tail and Steel Maze walls.
+    *   🧲 **Food Magnet:** Pulls nearby food, coins, and power-ups toward your head.
+    *   ⏳ **Chrono-Slow:** Slows snake movement by 31% for razor-sharp control while **freezing your Combo Timer** (`❄`).
+    *   💎 **Score Frenzy:** Instantly bursts 3 bonus Gold Coins onto the board and doubles (**2x**) all points earned for 8 seconds.
+    *   ✂️ **Length Cutter:** Trims 5 segments off your tail (or awards an extra **`+65` Compact Bonus** if your snake is already short).
+*   **5-Track Procedural Chiptune Jukebox & Audio-Synced Haptics 2.0:**
+    *   Cycle between 3 starter chiptune tracks (*Synthpulse*, *Cyber Chase*, *8-Bit Dungeon*) and 2 unlockable tracks (*Overdrive*, *Boss Vortex*) with live 4-note menu preview riffs, dynamic combo pitch-shifting, and dual-engine tactile vibration patterns.
 
 ---
 
 ### 🕹️ How to Play
-*   **Steer:** Swipe anywhere inside the screen border on mobile, or tap the responsive on-screen D-pad. On desktop, steer using **WASD** or **Arrow Keys**.
-*   **Grow & Score:** Eat normal food to grow. Collect coins to trigger a double power-up (Ghost + Magnet) and stack consecutive combos for exponential score multipliers.
-*   **Gear Icon (⚙️):** Tap the physical button at the top-left to pull up the settings tray (basic options sit on top; performance controls reside under *Advanced Settings*).
-*   **Play/Pause (▶ / ❚❚):** Real-time pause state handling that suspends game updates while preserving rendering and animation threads.
+*   **Steer:** Swipe anywhere inside the screen border on mobile, or tap the responsive **Tantalum LED** D-Pad. On desktop, steer using **WASD** or **Arrow Keys**.
+*   **Grow, Chain & Smash:** Eat normal food to grow and advance the 4-level Pac-Man style Maze cycle. Collect 10 Coins to trigger a **Jackpot** (`+100` pts, full maze wipe, and simultaneous Ghost + Magnet powers).
+*   **Gear Icon (⚙️):** Tap the top-left gear button to open the 5-Category Accordion Settings Menu.
+*   **Play/Pause (▶ / ❚❚):** Tap the top-right button for an instant pause overlay that suspends physics and chiptune timers while preserving rendering threads.
+*   **Dev Mode Easter Egg:** Open **⚙️ → Help → About Retro Snake** and tap **`Version 3.5`** 5 times rapidly to unlock all Screen Themes, Handheld Shells, Snake Skins, and Chiptune Tracks immediately for testing!
 
 ---
 
 ### 🔧 Hacking Guide (Quick-Win Customizations)
-Because the entire engine is written in a single file and clearly segmented, you can open `index.html` in any text editor and easily customize the game. Search for `SECTION:` to jump directly to any functional subsystem.
+Because the entire engine lives in a single file (`index.html`, 5,427 lines of code) and is clearly segmented, you can open it in any text editor and customize the game in seconds. Search for `SECTION:` to jump directly to any subsystem.
 
 | What you want to do | Where to look | How to do it |
 | :--- | :--- | :--- |
-| **Add a visual theme** | `SECTION: CONFIG & CONSTANTS` | Push a new theme object onto the `gameThemes` array. |
-| **Create a custom snake skin** | `SECTION: CONFIG & CONSTANTS` | Add a new configuration onto the `snakeSkins` array. |
-| **Resize the grid board** | `SECTION: CONFIG & CONSTANTS` | Modify the `gridSize`, `tileCountX`, or `tileCountY` constants. |
-| **Change point values** | `SECTION: CONFIG & CONSTANTS` | Tweak the speeds and values inside the `difficultySettings` structure. |
-| **Modify sound pitches** | `SECTION: AUDIO ENGINE` | Edit the frequency maps inside the `play*Sound()` helper functions. |
+| **Add a game mode** | `SECTION: GAME MODES` | Push a new mode configuration object onto the `gameModes` array. |
+| **Create a new maze layout** | `SECTION: FOOD, COINS, POWER-UPS & 12 PAC-STYLE MAZE BLUEPRINTS` | Push a coordinate generator function onto `MAZE_TEMPLATES`. |
+| **Add a chiptune track** | `SECTION: AUDIO, 5-TRACK CHIPTUNE JUKEBOX & HAPTICS 2.0 ENGINE` | Push a 16-step `bass` and `lead` frequency array onto `musicTracks`. |
+| **Add a visual screen theme** | `SECTION: THEMES, PHONE SKINS & SNAKE SKINS` | Push a new palette object onto the `gameThemes` array. |
+| **Create a custom snake skin** | `SECTION: THEMES, PHONE SKINS & SNAKE SKINS` | Add a multi-stop gradient array onto the `snakeSkins` array. |
+| **Tweak menu color theory** | `SECTION: COLOR-THEORY DYNAMIC MENU THEME ENGINE` | Adjust luminance clamps or accent rules in `applyDynamicMenuTheme()`. |
+| **Resize the grid board** | `SECTION: CONFIG, CONSTANTS & DOM REFERENCES` | Modify the `gridSize`, `tileCountX`, or `tileCountY` constants. |
 
 ---
 
 # ⚙️ PART II: THE SYSTEMS ARCHITECT SPECIFICATION
 *An uncompromising technical breakdown of the performance optimizations, mathematical safeguards, and thread-friendly rendering architecture running under the hood.*
 
-### 1. The Fixed-Timestep Game Loop
-Most amateur web games tie their game update ticks directly to the browser's render rate (`requestAnimationFrame`). This causes a severe gameplay bug: the snake moves at light-speed on 144Hz desktop monitors and crawls sluggishly on 60Hz mobile screens.
-
-Retrosnake solves this by utilizing an accumulator-based delta loop. Physics updates are locked to a strict millisecond interval (`currentSnakeSpeed`), while frames are drawn dynamically according to the screen's actual refresh rate.
+### 1. The Fixed-Timestep Game Loop (With Chrono-Slow Dilation)
+Tying game logic updates directly to `requestAnimationFrame` causes the snake to move at light-speed on 144Hz desktop monitors and crawl on 60Hz mobile screens. Retrosnake decouples physics from rendering using an accumulator-based delta loop, dynamically dilating the step interval by `1.45x` when **Chrono-Slow** is active without altering the player's underlying speed progression:
 
 ```javascript
-// Fixed-Timestep Physics Loop inside requestAnimationFrame
+const effectiveStepSpeed = (snakeStatus && snakeStatus.chronoMode)
+    ? Math.round(currentSnakeSpeed * 1.45)
+    : currentSnakeSpeed;
+
 gameUpdateAccumulator += deltaTime;
-while (gameUpdateAccumulator >= currentSnakeSpeed) {
+while (gameUpdateAccumulator >= effectiveStepSpeed) {
     updateGameLogic();
-    gameUpdateAccumulator -= currentSnakeSpeed;
+    gameUpdateAccumulator -= effectiveStepSpeed;
     if (isGameOver) break;
 }
 ```
 
 ---
 
-### 2. Offscreen Canvas Caching (`blockImageCache`)
-Drawing complex visual effects like 3D beveled blocks, multi-stop linear gradients, and neon shadows inside the main canvas animation cycle is incredibly heavy. On low-end mobile devices, redrawing these elements 60 to 90 times per second directly causes frame drops and high battery drain.
+### 2. Offscreen Canvas Caching (`blockImageCache`) & `ULTIMATE+` Pipeline
+Drawing 3D beveled blocks and multi-stop gradients 60–90 times per second is expensive on mobile GPUs. The first time a styled block of a given color is requested, Retrosnake compiles its bevels and highlights onto an in-memory `tempCanvas` once (`blockImageCache[fillColor]`). Every subsequent frame performs a fast GPU-accelerated blit.
 
-Retrosnake implements a dynamic offscreen cache. The first time a styled block of a specific color is rendered, the engine compiles its shadows, bevels, and borders onto an in-memory `tempCanvas` once. Every subsequent frame bypasses active drawing math completely and performs a lightning-fast, GPU-accelerated blit of the pre-cached canvas block.
-
-```javascript
-// Render Cache Check & pre-draw allocation
-if (fillColor && blockImageCache[fillColor]) {
-    targetCtx.drawImage(blockImageCache[fillColor], blockX, blockY);
-    return;
-}
-```
+Furthermore, both standard snake rendering and **Star Power** rainbow rendering update the offscreen `snakeCanvas` (`snakeCtx`) before blitting to the main context—ensuring that `ULTIMATE+` additive bloom (`globalCompositeOperation = 'lighter'`) always tracks the live snake position without leaving frozen burn-in artifacts.
 
 ---
 
-### 3. Smashed Retina/High-DPI Scaling Bug
-Modern mobile devices utilize high Device Pixel Ratios (DPR > 1) to keep text and shapes sharp. If you scale a Canvas backing store to match the physical pixel density but blit an offscreen canvas without destination constraints, the browser renders physical pixels 1:1, resulting in a giant, zoomed-in, off-center snake on Retina displays.
+### 3. Continuous "Living Mercury" Tube Renderer & Wrap-Around Sub-Path Splitting
+Rendering a continuous rounded-bar liquid metal snake (`lineCap = 'round'`, `lineJoin = 'round'`) in a wrap-around arena presents a classic geometric trap: when the snake crosses a screen boundary (e.g., `x = 19` to `x = 0`), a naive continuous path draws a silver bar slashing across the entire screen.
 
-This engine completely squashes this bug by decoupling the backing store scaling from the final composite pass. The logical game bounds are explicitly enforced on the draw call, instructing the browser's GPU to scale the high-DPI backing canvas down cleanly to the screen boundaries.
-
-```javascript
-// Scale constraint blitting
-ctx.drawImage(snakeCanvas, 0, 0, tileCountX * gridSize, tileCountY * gridSize);
-```
-
----
-
-### 4. Non-Blocking Mobile Touch & Passive Listeners
-To achieve an immediate, console-grade feedback loop on touch screens without chugging the main thread, the engine incorporates two distinct mobile input optimizations:
-1. **Passive Listeners:** The touch hooks register with `{ passive: true }`. This explicitly signals to the mobile browser's layout engine that the swipe interactions will not block scrolling, completely eliminating the 100-300ms touch-responsiveness delay.
-2. **Single-Trigger Swiping:** Touchmove listener locks direction adjustments with a strict boolean check (`__swipeDone`). The engine fires exactly *one* direction update the instant displacement crosses a 24px threshold, ignoring the rest of the finger-dragging stream until the touch is lifted. This shields the main thread from redundant event processing.
+Retrosnake solves this by partitioning the snake array into **contiguous non-wrapping runs** (`getContiguousSnakeRuns()`) whenever the Manhattan distance between consecutive segments exceeds `1`, then applying a 4-pass quicksilver chrome shader and reactive combo plasma core to each contiguous run:
 
 ```javascript
-swipeTarget.addEventListener('touchmove', (e) => {
-    if (!swipeEnabled || __swipeDone) return;
-    const t = e.changedTouches[0];
-    const ddx = t.clientX - __swipeStartX;
-    const ddy = t.clientY - __swipeStartY;
-    
-    if (Math.abs(ddx) < SWIPE_THRESHOLD && Math.abs(ddy) < SWIPE_THRESHOLD) return;
-    
-    if (Math.abs(ddx) > Math.abs(ddy)) {
-        queueDirectionChange(ddx > 0 ? 1 : -1, 0);
-    } else {
-        queueDirectionChange(0, ddy > 0 ? 1 : -1);
+function getContiguousSnakeRuns() {
+    const runs = [];
+    if (!snake || snake.length === 0) return runs;
+    let currentRun = [snake[0]];
+    for (let i = 1; i < snake.length; i++) {
+        const prev = snake[i - 1], curr = snake[i];
+        if (Math.abs(prev.x - curr.x) + Math.abs(prev.y - curr.y) === 1) {
+            currentRun.push(curr);
+        } else {
+            runs.push(currentRun);
+            currentRun = [curr];
+        }
     }
-    __swipeDone = true; // Locks swipe process until next touchstart
-}, { passive: true });
-```
-
----
-
-### 5. Buffered D-Pad Command Queue
-To support hyper-fast, tactical arcade plays without input dropping or accidental self-destruction (such as immediate 180-degree self-collisions), Retrosnake implements a custom command buffer queue with a length limit of 2. It tracks inputs independently of the physics ticks, ensuring swift, sequential inputs are queued and executed exactly one valid step at a time.
-
-```javascript
-// Buffered Input Queue handling
-const lastMove = inputQueue.length > 0 ? inputQueue[inputQueue.length - 1] : { dx: dx, dy: dy };
-const isReverseHorizontal = lastMove.dx !== 0 && newDx === -lastMove.dx;
-const isReverseVertical = lastMove.dy !== 0 && newDy === -lastMove.dy;
-
-if (!isReverseHorizontal && !isReverseVertical) {
-    inputQueue.push({ dx: newDx, dy: newDy });
+    if (currentRun.length > 0) runs.push(currentRun);
+    return runs;
 }
 ```
 
 ---
 
-### 6. Procedural Web Audio Synthesizer
-Rather than loading, caching, and licensing heavy MP3 or WAV files, Retrosnake features a fully integrated Web Audio API sound generator. Sounds are synthesized programmatically on the fly from raw audio nodes, generating clean, nostalgic 8-bit soundscapes with **absolutely zero network payload.**
-
-To prevent harsh speaker clicking and deliver organic sound envelopes, the generator utilizes exponential curves to shape pitch glides, volume attacks, and decays.
-
-```javascript
-// Low-level Web Audio Oscillator synthesis
-function __sfxTone(freq, freqEnd, type, dur, vol, delay) {
-    const ctx = getAudioCtx();
-    if (!ctx) return;
-    const t0 = ctx.currentTime + (delay || 0);
-    const osc = ctx.createOscillator();
-    const gain = ctx.createGain();
-    
-    osc.type = type || 'square';
-    osc.frequency.setValueAtTime(freq, t0);
-    if (freqEnd && freqEnd !== freq) {
-        osc.frequency.exponentialRampToValueAtTime(Math.max(1, freqEnd), t0 + dur);
-    }
-    
-    gain.gain.setValueAtTime(0.0001, t0);
-    gain.gain.exponentialRampToValueAtTime(vol, t0 + 0.006); // Linear-styled sharp attack
-    gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);  // Exponential smooth decay
-    
-    osc.connect(gain);
-    gain.connect(ctx.destination);
-    osc.start(t0);
-    osc.stop(t0 + dur + 0.03);
-}
-```
+### 4. Live Color-Theory Menu Harmonization Engine (`applyDynamicMenuTheme`)
+To fuse the 5-Category Accordion GUI with 16 distinct Screen Themes and 16 Phone Shells without color clashing or unreadable text, `applyDynamicMenuTheme()` computes CSS Custom Properties (`--menu-bg-top`, `--menu-bg-bot`, `--menu-accent`, `--menu-pill-border`, `--menu-btn-text`) in real time:
+1. **Dark-Glass Luminance Clamp:** Blends 60% of the active Screen Theme's `canvasBg` with 40% of the Phone Shell's `style`, normalizing maximum RGB channels into a deep dark-glass range (`18..48` top stop, `11..30` bottom stop) so even bright themes (*Classic*, *Skyward*) produce a rich, high-contrast dark card surface.
+2. **Contrast-Guarded Accent Extraction:** Lifts low-luminance theme accents (`ensureReadableAccentHex`) so category headers, toggle switches, and the `Save & Play` pill always maintain high readability, while automatically switching button ink (`--menu-btn-text`) via luminance calculation (`isColorLight`).
 
 ---
 
-### 7. Safe Modulo Coordinate Wrapping
-Wrapping coordinates in wrap-less (wall-off) modes can easily cause index crashes when the snake glides off the left or top boundaries, as standard JavaScript modulo operations return negative values on negative dividends (e.g., `-1 % 20` resolves to `-1` instead of wrapping back to `19`).
+### 5. Edge-to-Edge Smartphone Fit & High-DPI Canvas (`scaleGameToFitScreen` & `resizeCanvasForDPR`)
+1. **Zero-Gap Mobile Portrait Fit:** On tall modern smartphones (such as the Pixel 10 Pro), browser toolbars can cause vertical scaling (`scaleY`) to be slightly smaller than horizontal scaling (`scaleX`), which under naive uniform scaling leaves ~15px black gaps on the left and right edges. Retrosnake dynamically expands `.game-wrapper`'s minimum bounds to `Math.ceil(viewportWidth / scale)` × `Math.ceil(viewportHeight / scale)` on mobile portrait viewports so the outer handheld casing hugs all four physical screen edges (`0px` side gap) while the inner canvas and D-Pad scale proportionally without clipping.
+2. **High-DPI Retina Blitting:** Enforces logical game dimensions (`tileCountX * gridSize`, `tileCountY * gridSize`) on every `ctx.drawImage(snakeCanvas, ...)` composite pass so high-DPI backing stores (`devicePixelRatio > 1`) scale down with razor-sharp pixel precision.
 
-Retrosnake hardens its wrapping math to be entirely boundary-safe. Adding grid bounds prior to calculating modulo ensures wrapped coordinates remain strictly positive integers under all movement circumstances.
+---
+
+### 6. Head-Vector Safety Corridor & Alcove-Aware Spawner
+Because Mazes evolve dynamically during gameplay (growing `+1` block per food for 4 levels before morphing into a new 12-blueprint layout), two mathematical guards protect player fairness:
+1. **`isCellSafeForObstacle(x, y)`:** Excludes all occupied cells *plus* a 4-tile forward corridor along the snake head's movement vector `(dx, dy)` and a 1-tile immediate buffer around the head, guaranteeing a maze wall never materializes directly in front of the player.
+2. **`isCellGoodForCoin(x, y)`:** Evaluates orthogonal neighbors after maze shifts to ensure coins, food, and power-ups never spawn boxed inside 3-wall dead-end alcoves.
+
+---
+
+### 7. Non-Blocking Mobile Touch, Passive Listeners & Buffered Command Queue
+*   **Passive Touch Hooks (`{ passive: true }`):** Signals to the mobile browser compositor that swipe gestures will not block scrolling, eliminating touch latency.
+*   **Single-Trigger Swiping (`__swipeDone`):** Fires exactly one direction turn the instant finger displacement crosses `24px`, shielding the main thread from redundant `touchmove` events.
+*   **Buffered Input Queue (`MAX_INPUT_QUEUE_LENGTH = 2`):** Queues rapid sequential turns independently of physics ticks to prevent accidental 180-degree self-collisions.
+
+---
+
+### 8. Procedural Web Audio Synthesizer, 5-Track Jukebox & Audio-Synced Haptics 2.0
+*   **Zero-Asset Web Audio Engine (`__sfxTone`):** Synthesizes all sound effects and 5 selectable chiptune background tracks on the fly using exponential frequency glides and click-free gain envelopes, plus dynamic pentatonic pitch-shifting that rises with your active combo multiplier.
+*   **Dual-Engine Tactile Synthesizer (`triggerHaptic`):** Bridges native `Capacitor.Plugins.Haptics` and standard HTML5 `navigator.vibrate([])` pulse arrays so D-Pad micro-clicks (`[8]`), 2-note coin chimes (`[10, 35, 18]`), 4-note power-up cascades (`[10, 25, 14, 25, 24]`), and maze-shatter rumbles (`[25, 20, 35, 20, 50]`) match the exact rhythm of the audio engine.
+
+---
+
+### 9. Safe Modulo Coordinate Wrapping
+Standard JavaScript modulo operations return negative values on negative dividends (`-1 % 20 === -1`). Retrosnake hardens wrap-around math to remain strictly positive across all boundaries:
 
 ```javascript
-// Boundary-Safe Modulo coordinate wrapper
 __hx = (__hx + tileCountX) % tileCountX;
 __hy = (__hy + tileCountY) % tileCountY;
 ```
@@ -193,12 +175,11 @@ __hy = (__hy + tileCountY) % tileCountY;
 # 🤖 PART III: THE AI COLLABORATION BLUEPRINT
 *How to design code to act as a flawless blueprint for artificial intelligence.*
 
-Retrosnake was built under a modern development philosophy: **writing code that is as legible to AI LLMs as it is to human compilers.** 
+Retrosnake was built under a modern development philosophy: **writing code that is as legible to AI LLMs as it is to human compilers.**
 
-To prevent AI assistants from breaking critical subsystems during collaborative refactoring sessions, this file features a strict semantic system:
-1. **Plain-English Inline Warnings:** Critical segments (like high-DPI scaling constraints and the delta loop logic) are marked with detailed warning comments. This signals to AI models to maintain those exact parameters during code revisions.
-2. **Modular Architecture Maps:** The header comment of `index.html` details a complete map of the monolithic file. This provides instant structural hierarchy to a language model's attention window, preventing it from generating duplicate helper functions or redundant namespaces.
-3. **Strict Constants Separation:** Environmental parameters (like tick speeds, physics constants, and theme arrays) are isolated from execution states, allowing AI code models to easily adjust or add features without introducing logical regressions.
+1. **Plain-English Inline Warnings:** Critical segments (such as High-DPI blitting bounds and persistent Star rules) carry explicit inline warnings so AI models preserve those invariants during refactoring.
+2. **Modular Architecture Maps:** The top header block of `index.html` indexes every `SECTION:` banner in the file, giving an AI model instant structural hierarchy within its context window.
+3. **Strict Constants & State Separation:** Declarative arrays (`gameModes`, `MAZE_TEMPLATES`, `musicTracks`, `gameThemes`, `phoneColors`, `snakeSkins`) are cleanly separated from execution state, making extensions effortless and regression-free.
 
 ---
 
@@ -208,6 +189,8 @@ Released under the **MIT License**—completely open source. You can study it, h
 ##### 🤝 Credits & Acknowledgments
 Created by **the Digital Spellcaster**—human design, direction, and structural vision.
 
-The engine core, optimization sweeps, and thirteen months of deep-trench coding were developed hand-in-hand with **Gemini**. **Claude (Anthropic)** contributed to the final aesthetic visual polish. Every single decision was directed by a human; every block of code was forged through collaborative AI programming. This codebase stands as a testament to what a human-AI partnership can achieve.
+The engine core, optimization sweeps, v3.5 expansion, and deep-trench coding were developed hand-in-hand with **Gemini**. **Claude (Anthropic)** contributed to early aesthetic visual polish. Every single decision was directed by a human; every block of code was forged through collaborative AI programming. This codebase stands as a testament to what a human-AI partnership can achieve.
 
 *And a very special thank you to my Mom—the one who started this loop by giving me the tools. This one is for you. ❤*
+
+https://github.com/Digital-Spellcaster/Retrosnake
